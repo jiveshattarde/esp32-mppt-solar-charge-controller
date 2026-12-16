@@ -1,4 +1,4 @@
-# esp32-mppt-solar-charge-controller
+# ESP32-MPPT-Solar-Charge-Controller
 18 V solar to 3S Li-ion synchronous buck MPPT controller with ESP32-WROOM-32
 
 # Synchronous Buck MPPT Solar Charge Controller with ESP32-WROOM-32
