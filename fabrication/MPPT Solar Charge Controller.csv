@@ -1,0 +1,21 @@
+Reference,Qty,Value,Exclude from Position Files,Footprint,Datasheet
+1N5822,1,D_Schottky,${EXCLUDE_FROM_POS_FILES},Diode_THT:D_DO-201AD_P15.24mm_Horizontal,
+"3.3V1,12V1",2,Conn_01x02,${EXCLUDE_FROM_POS_FILES},Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,
+"BAT_OUT1,PV_IN1",2,Screw_Terminal_01x02,${EXCLUDE_FROM_POS_FILES},"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+"C_BOOT1,C_EN1,C_F1,C_F2,C_HF3,C_INA1",6,C,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,
+"C_BULK1,C_BULK_OUT1",2,C_Polarized,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,
+"C_DRV1,C_DRV2,C_ESP1",3,C_Polarized,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,
+C_ESP2,1,C_Polarized,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,
+"C_HF1,C_HF2,C_OUT1,C_OUT2",4,C,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm,
+D_BOOT1,1,1N4148,${EXCLUDE_FROM_POS_FILES},Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf
+F1,1,Fuse,${EXCLUDE_FROM_POS_FILES},Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open,
+J_PROG1,1,Conn_01x04,${EXCLUDE_FROM_POS_FILES},Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,
+L1,1,L_Ferrite,${EXCLUDE_FROM_POS_FILES},Inductor_THT:L_Radial_D14.2mm_P10.00mm_Neosid_SD14,
+"Q_HS1,Q_LS1",2,IRLZ44N,${EXCLUDE_FROM_POS_FILES},Package_TO_SOT_THT:TO-220-3_Vertical,http://www.irf.com/product-info/datasheets/data/irlz44n.pdf
+"R1,R2,R3,R4,R_EN1,R_G1,R_G2,R_GS1,R_GS2,R_PU1",10,R,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,
+R5,1,R_Shunt,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_Shunt_L22.2mm_W8.0mm_PS14.30mm_P25.40mm,
+SW1,1,SW_EN,${EXCLUDE_FROM_POS_FILES},Button_Switch_THT:SW_PUSH_6mm,
+SW2,1,SW_BOOT,${EXCLUDE_FROM_POS_FILES},Button_Switch_THT:SW_PUSH_6mm,
+U1,1,IR2104,${EXCLUDE_FROM_POS_FILES},Package_DIP:DIP-8_W7.62mm,https://www.infineon.com/dgdl/ir2104.pdf?fileId=5546d462533600a4015355c7c1c31671
+U2,1,INA180A1,${EXCLUDE_FROM_POS_FILES},Package_DIP:DIP-6_W7.62mm,http://www.ti.com/lit/ds/symlink/ina180.pdf
+U3,1,ESP32-WROOM-32,${EXCLUDE_FROM_POS_FILES},RF_Module:ESP32-WROOM-32,https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
